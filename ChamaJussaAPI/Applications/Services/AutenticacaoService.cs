@@ -34,14 +34,14 @@ namespace ChamaJussaAPI.Applications.Services
 
         public TokenDto Login(LoginDto loginDto)
         {
-            usuario? usuario = _repository.ObterPorEmail(loginDto.Email);
+            Usuario? usuario = _repository.ObterPorEmail(loginDto.Email);
 
             if (usuario == null)
             {
                 throw new DomainException("E-mail ou senha inválidos");
             }
 
-            if (!VerificarSenha(loginDto.Senha, usuario.senha))
+            if (!VerificarSenha(loginDto.Senha, usuario.Senha))
             {
                 throw new DomainException("E-mail ou senha inválidos");
             }

@@ -3,17 +3,17 @@ using System.Collections.Generic;
 
 namespace ChamaJussaAPI.Domains;
 
-public partial class usuario
+public partial class Usuario
 {
-    public Guid usuario_id { get; set; }
+    public Guid UsuarioID { get; set; }
 
-    public string nome { get; set; } = null!;
+    public string Nome { get; set; } = string.Empty;
 
-    public string email { get; set; } = null!;
+    public string Email { get; set; } = string.Empty;
 
-    public byte[] senha { get; set; } = null!;
+    public byte[] Senha { get; set; } = null!;
 
-    public int nif { get; set; }
+    public int NIF { get; set; }
 
     public virtual ICollection<OrdemDeServico> OrdemDeServico { get; set; } = new List<OrdemDeServico>();
 }

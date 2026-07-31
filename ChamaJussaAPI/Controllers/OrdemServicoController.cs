@@ -42,7 +42,7 @@ namespace ChamaJussaAPI.Controllers
             try
             {
                 Guid usuarioId = ObterUsuarioIdLogado();
-                var osCriada = await _service.AdicionarAsync(osDto, usuarioId);
+                var osCriada = await _service.AdicionarAsync(osDto, usuarioId, _service.Get_storageService1());
                 return StatusCode(201, osCriada);
             }
             catch (DomainException ex)

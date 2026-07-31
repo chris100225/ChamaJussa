@@ -1,6 +1,3 @@
-using System;
-using System.Collections.Generic;
-using System.Linq;
 using ChamaJussaAPI.Contexts;
 using ChamaJussaAPI.Domains;
 using ChamaJussaAPI.Interfaces;
@@ -16,29 +13,29 @@ namespace ChamaJussaAPI.Repositories
             _context = context;
         }
 
-        public List<usuario> Listar()
+        public List<Usuario> Listar()
         {
-            return _context.usuario.ToList();
+            return _context.Usuario.ToList();
         }
 
-        public usuario? ObterPorId(Guid id)
+        public Usuario? ObterPorId(Guid id)
         {
-            return _context.usuario.Find(id);
+            return _context.Usuario.Find(id);
         }
 
-        public usuario? ObterPorEmail(string email)
+        public Usuario? ObterPorEmail(string email)
         {
-            return _context.usuario.FirstOrDefault(u => u.email == email);
+            return _context.Usuario.FirstOrDefault(u => u.Email == email);
         }
 
         public bool EmailExiste(string email)
         {
-            return _context.usuario.Any(u => u.email == email);
+            return _context.Usuario.Any(u => u.Email == email);
         }
 
-        public void Adicionar(usuario usuario)
+        public void Adicionar(Usuario usuario)
         {
-            _context.usuario.Add(usuario);
+            _context.Usuario.Add(usuario);
             _context.SaveChanges();
         }
     }

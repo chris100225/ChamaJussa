@@ -6,10 +6,10 @@ namespace ChamaJussaAPI.Interfaces
 {
     public interface IUsuarioRepository
     {
-        List<usuario> Listar();
-        usuario? ObterPorId(Guid id);
-        usuario? ObterPorEmail(string email);
+        List<Usuario> Listar();
+        Usuario? ObterPorId(Guid id);
+        Usuario? ObterPorEmail(string email);
         bool EmailExiste(string email);
-        void Adicionar(usuario usuario);
+        void Adicionar(Usuario usuario);
     }
 }

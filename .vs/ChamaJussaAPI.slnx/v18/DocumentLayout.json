@@ -1,42 +1,74 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\admin\\Desktop\\Chama Jussa\\Projeto IA\\API\\Cham jussa\\ChamaJussaAPI\\",
+  "WorkspaceRootPath": "C:\\Users\\42332992820\\Desktop\\ChamaJussaRefactor\\ChamaJussaAPI\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|c:\\users\\admin\\desktop\\chama jussa\\projeto ia\\api\\cham jussa\\chamajussaapi\\chamajussaapi\\wwwroot\\uploads\\os-c3a91caa-7c0d-43b9-9c1b-f3f4b1441421.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
-      "RelativeMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|solutionrelative:chamajussaapi\\wwwroot\\uploads\\os-c3a91caa-7c0d-43b9-9c1b-f3f4b1441421.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+      "AbsoluteMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|c:\\users\\42332992820\\desktop\\chamajussarefactor\\chamajussaapi\\chamajussaapi\\applications\\services\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|solutionrelative:chamajussaapi\\applications\\services\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|c:\\users\\admin\\desktop\\chama jussa\\projeto ia\\api\\cham jussa\\chamajussaapi\\chamajussaapi\\wwwroot\\uploads\\os-5666394a-8fb6-4b05-9452-4c57123567fb.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
-      "RelativeMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|solutionrelative:chamajussaapi\\wwwroot\\uploads\\os-5666394a-8fb6-4b05-9452-4c57123567fb.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+      "AbsoluteMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|c:\\users\\42332992820\\desktop\\chamajussarefactor\\chamajussaapi\\chamajussaapi\\applications\\services\\ordemservicoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|solutionrelative:chamajussaapi\\applications\\services\\ordemservicoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|c:\\users\\admin\\desktop\\chama jussa\\projeto ia\\api\\cham jussa\\chamajussaapi\\chamajussaapi\\wwwroot\\uploads\\os-413efcc8-fa91-46a1-96ce-5f3fdef2f513.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
-      "RelativeMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|solutionrelative:chamajussaapi\\wwwroot\\uploads\\os-413efcc8-fa91-46a1-96ce-5f3fdef2f513.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+      "AbsoluteMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|c:\\users\\42332992820\\desktop\\chamajussarefactor\\chamajussaapi\\chamajussaapi\\controllers\\ordemservicocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|solutionrelative:chamajussaapi\\controllers\\ordemservicocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|c:\\users\\admin\\desktop\\chama jussa\\projeto ia\\api\\cham jussa\\chamajussaapi\\chamajussaapi\\wwwroot\\uploads\\os-01c1acbb-b740-467a-ab2e-1eb9b13c91a8.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
-      "RelativeMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|solutionrelative:chamajussaapi\\wwwroot\\uploads\\os-01c1acbb-b740-467a-ab2e-1eb9b13c91a8.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+      "AbsoluteMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|c:\\users\\42332992820\\desktop\\chamajussarefactor\\chamajussaapi\\chamajussaapi\\dtos\\ordemservicodto\\lerordemservicodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|solutionrelative:chamajussaapi\\dtos\\ordemservicodto\\lerordemservicodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|c:\\users\\admin\\desktop\\chama jussa\\projeto ia\\api\\cham jussa\\chamajussaapi\\chamajussaapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|c:\\users\\42332992820\\desktop\\chamajussarefactor\\chamajussaapi\\chamajussaapi\\dtos\\ordemservicodto\\atualizarstatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|solutionrelative:chamajussaapi\\dtos\\ordemservicodto\\atualizarstatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|c:\\users\\42332992820\\desktop\\chamajussarefactor\\chamajussaapi\\chamajussaapi\\dtos\\ordemservicodto\\editarordemservicodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|solutionrelative:chamajussaapi\\dtos\\ordemservicodto\\editarordemservicodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|c:\\users\\42332992820\\desktop\\chamajussarefactor\\chamajussaapi\\chamajussaapi\\dtos\\ordemservicodto\\criarordemservicodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|solutionrelative:chamajussaapi\\dtos\\ordemservicodto\\criarordemservicodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|c:\\users\\42332992820\\desktop\\chamajussarefactor\\chamajussaapi\\chamajussaapi\\domains\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|solutionrelative:chamajussaapi\\domains\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|c:\\users\\42332992820\\desktop\\chamajussarefactor\\chamajussaapi\\chamajussaapi\\applications\\services\\autenticacaoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|solutionrelative:chamajussaapi\\applications\\services\\autenticacaoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|c:\\users\\42332992820\\desktop\\chamajussarefactor\\chamajussaapi\\chamajussaapi\\repositories\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|solutionrelative:chamajussaapi\\repositories\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|c:\\users\\42332992820\\desktop\\chamajussarefactor\\chamajussaapi\\chamajussaapi\\repositories\\ordemservicorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|solutionrelative:chamajussaapi\\repositories\\ordemservicorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|c:\\users\\42332992820\\desktop\\chamajussarefactor\\chamajussaapi\\chamajussaapi\\interfaces\\iusuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|solutionrelative:chamajussaapi\\interfaces\\iusuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|c:\\users\\42332992820\\desktop\\chamajussarefactor\\chamajussaapi\\chamajussaapi\\applications\\autenticacao\\geradortokenjwt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|solutionrelative:chamajussaapi\\applications\\autenticacao\\geradortokenjwt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|c:\\users\\42332992820\\desktop\\chamajussarefactor\\chamajussaapi\\chamajussaapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|solutionrelative:chamajussaapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|c:\\users\\admin\\desktop\\chama jussa\\projeto ia\\api\\cham jussa\\chamajussaapi\\chamajussaapi\\contexts\\chamajussacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|c:\\users\\42332992820\\desktop\\chamajussarefactor\\chamajussaapi\\chamajussaapi\\dtos\\autenticacaodto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|solutionrelative:chamajussaapi\\dtos\\autenticacaodto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|c:\\users\\42332992820\\desktop\\chamajussarefactor\\chamajussaapi\\chamajussaapi\\contexts\\chamajussacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|solutionrelative:chamajussaapi\\contexts\\chamajussacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|c:\\users\\admin\\desktop\\chama jussa\\projeto ia\\api\\cham jussa\\chamajussaapi\\chamajussaapi\\domains2\\item2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|solutionrelative:chamajussaapi\\domains2\\item2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|c:\\users\\admin\\desktop\\chama jussa\\projeto ia\\api\\cham jussa\\chamajussaapi\\chamajussaapi\\domains2\\local2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|solutionrelative:chamajussaapi\\domains2\\local2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|c:\\users\\admin\\desktop\\chama jussa\\projeto ia\\api\\cham jussa\\chamajussaapi\\chamajussaapi\\applications\\autenticacao\\geradortokenjwt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|solutionrelative:chamajussaapi\\applications\\autenticacao\\geradortokenjwt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|c:\\users\\42332992820\\desktop\\chamajussarefactor\\chamajussaapi\\chamajussaapi\\domains\\ordemdeservico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CF68D88-CFDE-B172-FB4E-963EAA8DAB43}|ChamaJussaAPI\\ChamaJussaAPI.csproj|solutionrelative:chamajussaapi\\domains\\ordemdeservico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -46,117 +78,228 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 6,
           "Children": [
             {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "os-c3a91caa-7c0d-43b9-9c1b-f3f4b1441421.png - PNG [1024x1536, 24 bits, PNG]",
-              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\Chama Jussa\\Projeto IA\\API\\Cham jussa\\ChamaJussaAPI\\ChamaJussaAPI\\wwwroot\\uploads\\os-c3a91caa-7c0d-43b9-9c1b-f3f4b1441421.png",
-              "RelativeDocumentMoniker": "ChamaJussaAPI\\wwwroot\\uploads\\os-c3a91caa-7c0d-43b9-9c1b-f3f4b1441421.png",
-              "ToolTip": "C:\\Users\\admin\\Desktop\\Chama Jussa\\Projeto IA\\API\\Cham jussa\\ChamaJussaAPI\\ChamaJussaAPI\\wwwroot\\uploads\\os-c3a91caa-7c0d-43b9-9c1b-f3f4b1441421.png - PNG [1024x1536, 24 bits, PNG]",
-              "RelativeToolTip": "ChamaJussaAPI\\wwwroot\\uploads\\os-c3a91caa-7c0d-43b9-9c1b-f3f4b1441421.png - PNG [1024x1536, 24 bits, PNG]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
-              "WhenOpened": "2026-07-29T22:29:51.085Z",
-              "EditorCaption": " - PNG [1024x1536, 24 bits, PNG]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "os-5666394a-8fb6-4b05-9452-4c57123567fb.png - PNG [1024x1536, 24 bits, PNG]",
-              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\Chama Jussa\\Projeto IA\\API\\Cham jussa\\ChamaJussaAPI\\ChamaJussaAPI\\wwwroot\\uploads\\os-5666394a-8fb6-4b05-9452-4c57123567fb.png",
-              "RelativeDocumentMoniker": "ChamaJussaAPI\\wwwroot\\uploads\\os-5666394a-8fb6-4b05-9452-4c57123567fb.png",
-              "ToolTip": "C:\\Users\\admin\\Desktop\\Chama Jussa\\Projeto IA\\API\\Cham jussa\\ChamaJussaAPI\\ChamaJussaAPI\\wwwroot\\uploads\\os-5666394a-8fb6-4b05-9452-4c57123567fb.png - PNG [1024x1536, 24 bits, PNG]",
-              "RelativeToolTip": "ChamaJussaAPI\\wwwroot\\uploads\\os-5666394a-8fb6-4b05-9452-4c57123567fb.png - PNG [1024x1536, 24 bits, PNG]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
-              "WhenOpened": "2026-07-29T22:29:50.463Z",
-              "EditorCaption": " - PNG [1024x1536, 24 bits, PNG]"
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "os-413efcc8-fa91-46a1-96ce-5f3fdef2f513.png - PNG [1024x1536, 24 bits, PNG]",
-              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\Chama Jussa\\Projeto IA\\API\\Cham jussa\\ChamaJussaAPI\\ChamaJussaAPI\\wwwroot\\uploads\\os-413efcc8-fa91-46a1-96ce-5f3fdef2f513.png",
-              "RelativeDocumentMoniker": "ChamaJussaAPI\\wwwroot\\uploads\\os-413efcc8-fa91-46a1-96ce-5f3fdef2f513.png",
-              "ToolTip": "C:\\Users\\admin\\Desktop\\Chama Jussa\\Projeto IA\\API\\Cham jussa\\ChamaJussaAPI\\ChamaJussaAPI\\wwwroot\\uploads\\os-413efcc8-fa91-46a1-96ce-5f3fdef2f513.png - PNG [1024x1536, 24 bits, PNG]",
-              "RelativeToolTip": "ChamaJussaAPI\\wwwroot\\uploads\\os-413efcc8-fa91-46a1-96ce-5f3fdef2f513.png - PNG [1024x1536, 24 bits, PNG]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
-              "WhenOpened": "2026-07-29T22:29:49.855Z",
-              "EditorCaption": " - PNG [1024x1536, 24 bits, PNG]"
+              "Title": "OrdemServicoController.cs",
+              "DocumentMoniker": "C:\\Users\\42332992820\\Desktop\\ChamaJussaRefactor\\ChamaJussaAPI\\ChamaJussaAPI\\Controllers\\OrdemServicoController.cs",
+              "RelativeDocumentMoniker": "ChamaJussaAPI\\Controllers\\OrdemServicoController.cs",
+              "ToolTip": "C:\\Users\\42332992820\\Desktop\\ChamaJussaRefactor\\ChamaJussaAPI\\ChamaJussaAPI\\Controllers\\OrdemServicoController.cs",
+              "RelativeToolTip": "ChamaJussaAPI\\Controllers\\OrdemServicoController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAtwC4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T12:01:33.353Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "os-01c1acbb-b740-467a-ab2e-1eb9b13c91a8.png - PNG [1024x1536, 24 bits, PNG]",
-              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\Chama Jussa\\Projeto IA\\API\\Cham jussa\\ChamaJussaAPI\\ChamaJussaAPI\\wwwroot\\uploads\\os-01c1acbb-b740-467a-ab2e-1eb9b13c91a8.png",
-              "RelativeDocumentMoniker": "ChamaJussaAPI\\wwwroot\\uploads\\os-01c1acbb-b740-467a-ab2e-1eb9b13c91a8.png",
-              "ToolTip": "C:\\Users\\admin\\Desktop\\Chama Jussa\\Projeto IA\\API\\Cham jussa\\ChamaJussaAPI\\ChamaJussaAPI\\wwwroot\\uploads\\os-01c1acbb-b740-467a-ab2e-1eb9b13c91a8.png - PNG [1024x1536, 24 bits, PNG]",
-              "RelativeToolTip": "ChamaJussaAPI\\wwwroot\\uploads\\os-01c1acbb-b740-467a-ab2e-1eb9b13c91a8.png - PNG [1024x1536, 24 bits, PNG]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
-              "WhenOpened": "2026-07-29T22:29:48.804Z",
-              "EditorCaption": " - PNG [1024x1536, 24 bits, PNG]"
+              "DocumentIndex": 16,
+              "Title": "OrdemDeServico.cs",
+              "DocumentMoniker": "C:\\Users\\42332992820\\Desktop\\ChamaJussaRefactor\\ChamaJussaAPI\\ChamaJussaAPI\\Domains\\OrdemDeServico.cs",
+              "RelativeDocumentMoniker": "ChamaJussaAPI\\Domains\\OrdemDeServico.cs",
+              "ToolTip": "C:\\Users\\42332992820\\Desktop\\ChamaJussaRefactor\\ChamaJussaAPI\\ChamaJussaAPI\\Domains\\OrdemDeServico.cs",
+              "RelativeToolTip": "ChamaJussaAPI\\Domains\\OrdemDeServico.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAIBQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T12:00:41.232Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\Chama Jussa\\Projeto IA\\API\\Cham jussa\\ChamaJussaAPI\\ChamaJussaAPI\\Program.cs",
-              "RelativeDocumentMoniker": "ChamaJussaAPI\\Program.cs",
-              "ToolTip": "C:\\Users\\admin\\Desktop\\Chama Jussa\\Projeto IA\\API\\Cham jussa\\ChamaJussaAPI\\ChamaJussaAPI\\Program.cs",
-              "RelativeToolTip": "ChamaJussaAPI\\Program.cs",
-              "ViewState": "AgIAAF8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "AtualizarStatusDto.cs",
+              "DocumentMoniker": "C:\\Users\\42332992820\\Desktop\\ChamaJussaRefactor\\ChamaJussaAPI\\ChamaJussaAPI\\DTOs\\OrdemServicoDto\\AtualizarStatusDto.cs",
+              "RelativeDocumentMoniker": "ChamaJussaAPI\\DTOs\\OrdemServicoDto\\AtualizarStatusDto.cs",
+              "ToolTip": "C:\\Users\\42332992820\\Desktop\\ChamaJussaRefactor\\ChamaJussaAPI\\ChamaJussaAPI\\DTOs\\OrdemServicoDto\\AtualizarStatusDto.cs",
+              "RelativeToolTip": "ChamaJussaAPI\\DTOs\\OrdemServicoDto\\AtualizarStatusDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-29T22:21:33.727Z",
+              "WhenOpened": "2026-07-31T11:28:20.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LerOrdemServicoDto.cs",
+              "DocumentMoniker": "C:\\Users\\42332992820\\Desktop\\ChamaJussaRefactor\\ChamaJussaAPI\\ChamaJussaAPI\\DTOs\\OrdemServicoDto\\LerOrdemServicoDto.cs",
+              "RelativeDocumentMoniker": "ChamaJussaAPI\\DTOs\\OrdemServicoDto\\LerOrdemServicoDto.cs",
+              "ToolTip": "C:\\Users\\42332992820\\Desktop\\ChamaJussaRefactor\\ChamaJussaAPI\\ChamaJussaAPI\\DTOs\\OrdemServicoDto\\LerOrdemServicoDto.cs",
+              "RelativeToolTip": "ChamaJussaAPI\\DTOs\\OrdemServicoDto\\LerOrdemServicoDto.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwAsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T11:28:12.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrdemServicoService.cs",
+              "DocumentMoniker": "C:\\Users\\42332992820\\Desktop\\ChamaJussaRefactor\\ChamaJussaAPI\\ChamaJussaAPI\\Applications\\Services\\OrdemServicoService.cs",
+              "RelativeDocumentMoniker": "ChamaJussaAPI\\Applications\\Services\\OrdemServicoService.cs",
+              "ToolTip": "C:\\Users\\42332992820\\Desktop\\ChamaJussaRefactor\\ChamaJussaAPI\\ChamaJussaAPI\\Applications\\Services\\OrdemServicoService.cs",
+              "RelativeToolTip": "ChamaJussaAPI\\Applications\\Services\\OrdemServicoService.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAACMAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T11:11:43.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UsuarioService.cs",
+              "DocumentMoniker": "C:\\Users\\42332992820\\Desktop\\ChamaJussaRefactor\\ChamaJussaAPI\\ChamaJussaAPI\\Applications\\Services\\UsuarioService.cs",
+              "RelativeDocumentMoniker": "ChamaJussaAPI\\Applications\\Services\\UsuarioService.cs",
+              "ToolTip": "C:\\Users\\42332992820\\Desktop\\ChamaJussaRefactor\\ChamaJussaAPI\\ChamaJussaAPI\\Applications\\Services\\UsuarioService.cs",
+              "RelativeToolTip": "ChamaJussaAPI\\Applications\\Services\\UsuarioService.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAkwDsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T14:25:36.38Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "ChamaJussaContext.cs",
-              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\Chama Jussa\\Projeto IA\\API\\Cham jussa\\ChamaJussaAPI\\ChamaJussaAPI\\Contexts\\ChamaJussaContext.cs",
-              "RelativeDocumentMoniker": "ChamaJussaAPI\\Contexts\\ChamaJussaContext.cs",
-              "ToolTip": "C:\\Users\\admin\\Desktop\\Chama Jussa\\Projeto IA\\API\\Cham jussa\\ChamaJussaAPI\\ChamaJussaAPI\\Contexts\\ChamaJussaContext.cs",
-              "RelativeToolTip": "ChamaJussaAPI\\Contexts\\ChamaJussaContext.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Title": "EditarOrdemServicoDto.cs",
+              "DocumentMoniker": "C:\\Users\\42332992820\\Desktop\\ChamaJussaRefactor\\ChamaJussaAPI\\ChamaJussaAPI\\DTOs\\OrdemServicoDto\\EditarOrdemServicoDto.cs",
+              "RelativeDocumentMoniker": "ChamaJussaAPI\\DTOs\\OrdemServicoDto\\EditarOrdemServicoDto.cs",
+              "ToolTip": "C:\\Users\\42332992820\\Desktop\\ChamaJussaRefactor\\ChamaJussaAPI\\ChamaJussaAPI\\DTOs\\OrdemServicoDto\\EditarOrdemServicoDto.cs",
+              "RelativeToolTip": "ChamaJussaAPI\\DTOs\\OrdemServicoDto\\EditarOrdemServicoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-24T20:16:43.964Z",
+              "WhenOpened": "2026-07-31T11:28:18.955Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "ITEM2.cs",
-              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\Chama Jussa\\Projeto IA\\API\\Cham jussa\\ChamaJussaAPI\\ChamaJussaAPI\\Domains2\\ITEM2.cs",
-              "RelativeDocumentMoniker": "ChamaJussaAPI\\Domains2\\ITEM2.cs",
-              "ToolTip": "C:\\Users\\admin\\Desktop\\Chama Jussa\\Projeto IA\\API\\Cham jussa\\ChamaJussaAPI\\ChamaJussaAPI\\Domains2\\ITEM2.cs",
-              "RelativeToolTip": "ChamaJussaAPI\\Domains2\\ITEM2.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "CriarOrdemServicoDto.cs",
+              "DocumentMoniker": "C:\\Users\\42332992820\\Desktop\\ChamaJussaRefactor\\ChamaJussaAPI\\ChamaJussaAPI\\DTOs\\OrdemServicoDto\\CriarOrdemServicoDto.cs",
+              "RelativeDocumentMoniker": "ChamaJussaAPI\\DTOs\\OrdemServicoDto\\CriarOrdemServicoDto.cs",
+              "ToolTip": "C:\\Users\\42332992820\\Desktop\\ChamaJussaRefactor\\ChamaJussaAPI\\ChamaJussaAPI\\DTOs\\OrdemServicoDto\\CriarOrdemServicoDto.cs",
+              "RelativeToolTip": "ChamaJussaAPI\\DTOs\\OrdemServicoDto\\CriarOrdemServicoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA9AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-24T20:15:39.1Z"
+              "WhenOpened": "2026-07-31T11:28:16.699Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "LOCAL2.cs",
-              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\Chama Jussa\\Projeto IA\\API\\Cham jussa\\ChamaJussaAPI\\ChamaJussaAPI\\Domains2\\LOCAL2.cs",
-              "RelativeDocumentMoniker": "ChamaJussaAPI\\Domains2\\LOCAL2.cs",
-              "ToolTip": "C:\\Users\\admin\\Desktop\\Chama Jussa\\Projeto IA\\API\\Cham jussa\\ChamaJussaAPI\\ChamaJussaAPI\\Domains2\\LOCAL2.cs",
-              "RelativeToolTip": "ChamaJussaAPI\\Domains2\\LOCAL2.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "usuario.cs",
+              "DocumentMoniker": "C:\\Users\\42332992820\\Desktop\\ChamaJussaRefactor\\ChamaJussaAPI\\ChamaJussaAPI\\Domains\\usuario.cs",
+              "RelativeDocumentMoniker": "ChamaJussaAPI\\Domains\\usuario.cs",
+              "ToolTip": "C:\\Users\\42332992820\\Desktop\\ChamaJussaRefactor\\ChamaJussaAPI\\ChamaJussaAPI\\Domains\\usuario.cs",
+              "RelativeToolTip": "ChamaJussaAPI\\Domains\\usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-24T20:15:32.023Z"
+              "WhenOpened": "2026-07-31T11:27:25.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OrdemServicoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\42332992820\\Desktop\\ChamaJussaRefactor\\ChamaJussaAPI\\ChamaJussaAPI\\Repositories\\OrdemServicoRepository.cs",
+              "RelativeDocumentMoniker": "ChamaJussaAPI\\Repositories\\OrdemServicoRepository.cs",
+              "ToolTip": "C:\\Users\\42332992820\\Desktop\\ChamaJussaRefactor\\ChamaJussaAPI\\ChamaJussaAPI\\Repositories\\OrdemServicoRepository.cs",
+              "RelativeToolTip": "ChamaJussaAPI\\Repositories\\OrdemServicoRepository.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAuwGUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T11:13:29.997Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
-              "Title": "GeradorTokenJwt.cs",
-              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\Chama Jussa\\Projeto IA\\API\\Cham jussa\\ChamaJussaAPI\\ChamaJussaAPI\\Applications\\Autenticacao\\GeradorTokenJwt.cs",
-              "RelativeDocumentMoniker": "ChamaJussaAPI\\Applications\\Autenticacao\\GeradorTokenJwt.cs",
-              "ToolTip": "C:\\Users\\admin\\Desktop\\Chama Jussa\\Projeto IA\\API\\Cham jussa\\ChamaJussaAPI\\ChamaJussaAPI\\Applications\\Autenticacao\\GeradorTokenJwt.cs",
-              "RelativeToolTip": "ChamaJussaAPI\\Applications\\Autenticacao\\GeradorTokenJwt.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAUAAAAAAAAAA==",
+              "Title": "AutenticacaoService.cs",
+              "DocumentMoniker": "C:\\Users\\42332992820\\Desktop\\ChamaJussaRefactor\\ChamaJussaAPI\\ChamaJussaAPI\\Applications\\Services\\AutenticacaoService.cs",
+              "RelativeDocumentMoniker": "ChamaJussaAPI\\Applications\\Services\\AutenticacaoService.cs",
+              "ToolTip": "C:\\Users\\42332992820\\Desktop\\ChamaJussaRefactor\\ChamaJussaAPI\\ChamaJussaAPI\\Applications\\Services\\AutenticacaoService.cs",
+              "RelativeToolTip": "ChamaJussaAPI\\Applications\\Services\\AutenticacaoService.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAIAwwCsAAAA5AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-24T20:14:10.782Z"
+              "WhenOpened": "2026-07-31T11:11:29.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UsuarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\42332992820\\Desktop\\ChamaJussaRefactor\\ChamaJussaAPI\\ChamaJussaAPI\\Repositories\\UsuarioRepository.cs",
+              "RelativeDocumentMoniker": "ChamaJussaAPI\\Repositories\\UsuarioRepository.cs",
+              "ToolTip": "C:\\Users\\42332992820\\Desktop\\ChamaJussaRefactor\\ChamaJussaAPI\\ChamaJussaAPI\\Repositories\\UsuarioRepository.cs",
+              "RelativeToolTip": "ChamaJussaAPI\\Repositories\\UsuarioRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T14:28:13.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IUsuarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\42332992820\\Desktop\\ChamaJussaRefactor\\ChamaJussaAPI\\ChamaJussaAPI\\Interfaces\\IUsuarioRepository.cs",
+              "RelativeDocumentMoniker": "ChamaJussaAPI\\Interfaces\\IUsuarioRepository.cs",
+              "ToolTip": "C:\\Users\\42332992820\\Desktop\\ChamaJussaRefactor\\ChamaJussaAPI\\ChamaJussaAPI\\Interfaces\\IUsuarioRepository.cs",
+              "RelativeToolTip": "ChamaJussaAPI\\Interfaces\\IUsuarioRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T14:27:54.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GeradorTokenJwt.cs",
+              "DocumentMoniker": "C:\\Users\\42332992820\\Desktop\\ChamaJussaRefactor\\ChamaJussaAPI\\ChamaJussaAPI\\Applications\\Autenticacao\\GeradorTokenJwt.cs",
+              "RelativeDocumentMoniker": "ChamaJussaAPI\\Applications\\Autenticacao\\GeradorTokenJwt.cs",
+              "ToolTip": "C:\\Users\\42332992820\\Desktop\\ChamaJussaRefactor\\ChamaJussaAPI\\ChamaJussaAPI\\Applications\\Autenticacao\\GeradorTokenJwt.cs",
+              "RelativeToolTip": "ChamaJussaAPI\\Applications\\Autenticacao\\GeradorTokenJwt.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAawCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T14:23:38.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\42332992820\\Desktop\\ChamaJussaRefactor\\ChamaJussaAPI\\ChamaJussaAPI\\DTOs\\AutenticacaoDto\\LoginDto.cs",
+              "RelativeDocumentMoniker": "ChamaJussaAPI\\DTOs\\AutenticacaoDto\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\42332992820\\Desktop\\ChamaJussaRefactor\\ChamaJussaAPI\\ChamaJussaAPI\\DTOs\\AutenticacaoDto\\LoginDto.cs",
+              "RelativeToolTip": "ChamaJussaAPI\\DTOs\\AutenticacaoDto\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T14:21:44.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ChamaJussaContext.cs",
+              "DocumentMoniker": "C:\\Users\\42332992820\\Desktop\\ChamaJussaRefactor\\ChamaJussaAPI\\ChamaJussaAPI\\Contexts\\ChamaJussaContext.cs",
+              "RelativeDocumentMoniker": "ChamaJussaAPI\\Contexts\\ChamaJussaContext.cs",
+              "ToolTip": "C:\\Users\\42332992820\\Desktop\\ChamaJussaRefactor\\ChamaJussaAPI\\ChamaJussaAPI\\Contexts\\ChamaJussaContext.cs",
+              "RelativeToolTip": "ChamaJussaAPI\\Contexts\\ChamaJussaContext.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAIwAkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T14:21:14.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\42332992820\\Desktop\\ChamaJussaRefactor\\ChamaJussaAPI\\ChamaJussaAPI\\Program.cs",
+              "RelativeDocumentMoniker": "ChamaJussaAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\42332992820\\Desktop\\ChamaJussaRefactor\\ChamaJussaAPI\\ChamaJussaAPI\\Program.cs",
+              "RelativeToolTip": "ChamaJussaAPI\\Program.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-29T22:21:33.727Z"
             }
           ]
         }

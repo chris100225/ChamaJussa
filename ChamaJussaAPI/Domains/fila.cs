@@ -3,11 +3,11 @@ using System.Collections.Generic;
 
 namespace ChamaJussaAPI.Domains;
 
-public partial class fila
+public partial class Fila
 {
-    public int fila_id { get; set; }
+    public int FilaID { get; set; }
 
-    public string nome { get; set; } = null!;
+    public string Nome { get; set; } = string.Empty;
 
     public virtual ICollection<OrdemDeServico> OrdemDeServico { get; set; } = new List<OrdemDeServico>();
 }

@@ -3,13 +3,13 @@ using System.Collections.Generic;
 
 namespace ChamaJussaAPI.Domains;
 
-public partial class localizacao
+public partial class Localizacao
 {
-    public int localizacao_id { get; set; }
+    public int LocalizacaoID { get; set; }
 
-    public string nome { get; set; } = null!;
+    public string Nome { get; set; } = string.Empty;
 
-    public string andar { get; set; } = null!;
+    public string Andar { get; set; } = string.Empty;
 
     public virtual ICollection<OrdemDeServico> OrdemDeServico { get; set; } = new List<OrdemDeServico>();
 }

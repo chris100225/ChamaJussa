@@ -19,7 +19,7 @@ namespace ChamaJussaAPI.Applications.Autenticacao
             _config = config;
         }
 
-        public string GerarToken(usuario usuario)
+        public string GerarToken(Usuario usuario)
         {
             var chave = _config["Jwt:Key"]!;
             var issuer = _config["Jwt:Issuer"]!;
@@ -36,11 +36,11 @@ namespace ChamaJussaAPI.Applications.Autenticacao
             var securityKey = new SymmetricSecurityKey(keyBytes);
             var credentials = new SigningCredentials(securityKey, SecurityAlgorithms.HmacSha256);
 
-            var claims = new List<Claim>
+            var claims = new List<System.Security.Claims.Claim>
             {
-                new Claim(ClaimTypes.NameIdentifier, usuario.usuario_id.ToString()),
-                new Claim(ClaimTypes.Name, usuario.nome),
-                new Claim(ClaimTypes.Email, usuario.email)
+                new System.Security.Claims.Claim(ClaimTypes.NameIdentifier, usuario.UsuarioID.ToString()),
+                new System.Security.Claims.Claim(ClaimTypes.Name, usuario.Nome),
+                new System.Security.Claims.Claim(ClaimTypes.Email, usuario.Email)
             };
 
             var token = new JwtSecurityToken(

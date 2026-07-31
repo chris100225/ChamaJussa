@@ -38,68 +38,68 @@ namespace ChamaJussaAPI.Repositories
         public List<OrdemDeServico> ListarPorUsuario(Guid usuarioId)
         {
             return _context.OrdemDeServico
-                .Include(os => os.localizacao)
-                .Include(os => os.solicitanteNavigation)
-                .Include(os => os.statusNavigation)
-                .Include(os => os.filaNavigation)
-                .Where(os => os.solicitante == usuarioId)
+                .Include(os => os.Localizacao)
+                .Include(os => os.SolicitanteNavigation)
+                .Include(os => os.StatusOrdem)
+                .Include(os => os.Fila)
+                .Where(os => os.Solicitante == usuarioId)
                 .ToList();
         }
 
         public OrdemDeServico? ObterPorId(int id)
         {
             return _context.OrdemDeServico
-                .Include(os => os.localizacao)
-                .Include(os => os.solicitanteNavigation)
-                .Include(os => os.statusNavigation)
-                .Include(os => os.filaNavigation)
-                .FirstOrDefault(os => os.os_id == id);
+                .Include(os => os.Localizacao)
+                .Include(os => os.SolicitanteNavigation)
+                .Include(os => os.StatusOrdem)
+                .Include(os => os.Fila)
+                .FirstOrDefault(os => os.OSID == id);
         }
 
         public bool LocalizacaoExiste(int localizacaoId)
         {
-            return _context.localizacao.Any(l => l.localizacao_id == localizacaoId);
+            return _context.Localizacao.Any(l => l.LocalizacaoID == localizacaoId);
         }
 
         public bool StatusExiste(int statusId)
         {
-            return _context.status.Any(s => s.status_id == statusId);
+            return _context.StatusOrdem.Any(s => s.StatusOrdemID == statusId);
         }
 
         public int ObterStatusInicialId()
         {
-            var statusAberto = _context.status
-                .FirstOrDefault(s => s.nome.ToLower() == "aberto" || s.nome.ToLower() == "aberta");
+            var statusAberto = _context.StatusOrdem
+                .FirstOrDefault(s => s.Nome.ToLower() == "aberto" || s.Nome.ToLower() == "aberta");
 
             if (statusAberto != null)
             {
-                return statusAberto.status_id;
+                return statusAberto.StatusOrdemID;
             }
 
-            var primeiroStatus = _context.status.OrderBy(s => s.status_id).FirstOrDefault();
+            var primeiroStatus = _context.StatusOrdem.OrderBy(s => s.StatusOrdemID).FirstOrDefault();
             if (primeiroStatus != null)
             {
-                return primeiroStatus.status_id;
+                return primeiroStatus.StatusOrdemID;
             }
 
-            var novoStatus = new status { nome = "Aberto" };
-            _context.status.Add(novoStatus);
+            var novoStatus = new StatusOrdem { Nome = "Aberto" };
+            _context.StatusOrdem.Add(novoStatus);
             _context.SaveChanges();
-            return novoStatus.status_id;
+            return novoStatus.StatusOrdemID;
         }
 
         public int? ObterFilaInicialId()
         {
-            var primeiraFila = _context.fila.OrderBy(f => f.fila_id).FirstOrDefault();
+            var primeiraFila = _context.Fila.OrderBy(f => f.FilaID).FirstOrDefault();
             if (primeiraFila != null)
             {
-                return primeiraFila.fila_id;
+                return primeiraFila.FilaID;
             }
 
-            var novaFila = new fila { nome = "Geral" };
-            _context.fila.Add(novaFila);
+            var novaFila = new Fila { Nome = "Geral" };
+            _context.Fila.Add(novaFila);
             _context.SaveChanges();
-            return novaFila.fila_id;
+            return novaFila.FilaID;
         }
     }
 }

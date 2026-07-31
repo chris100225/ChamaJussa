@@ -19,26 +19,26 @@ namespace ChamaJussaAPI.Applications.Services
             _repository = repository;
         }
 
-        private static LerUsuarioDto LerDto(usuario usuario)
+        private static LerUsuarioDto LerDto(Usuario usuario)
         {
             return new LerUsuarioDto
             {
-                Id = usuario.usuario_id,
-                Nome = usuario.nome,
-                NIF = usuario.nif,
-                Email = usuario.email
+                Id = usuario.UsuarioID,
+                Nome = usuario.Nome,
+                NIF = usuario.NIF,
+                Email = usuario.Email
             };
         }
 
         public List<LerUsuarioDto> Listar()
         {
-            List<usuario> usuarios = _repository.Listar();
+            List<Usuario> usuarios = _repository.Listar();
             return usuarios.Select(u => LerDto(u)).ToList();
         }
 
         public LerUsuarioDto ObterPorId(Guid id)
         {
-            usuario? usuario = _repository.ObterPorId(id);
+            Usuario? usuario = _repository.ObterPorId(id);
             if (usuario == null)
             {
                 throw new DomainException("Usuário não existe.");
@@ -74,13 +74,13 @@ namespace ChamaJussaAPI.Applications.Services
                 throw new DomainException("Já existe um usuário com este e-mail.");
             }
 
-            usuario usuario = new usuario
+            Usuario usuario = new Usuario
             {
-                usuario_id = Guid.NewGuid(),
-                nome = usuarioDto.Nome,
-                nif = usuarioDto.NIF,
-                email = usuarioDto.Email,
-                senha = HashSenha(usuarioDto.Senha)
+                UsuarioID = Guid.NewGuid(),
+                Nome = usuarioDto.Nome,
+                NIF = usuarioDto.NIF,
+                Email = usuarioDto.Email,
+                Senha = HashSenha(usuarioDto.Senha)
             };
 
             _repository.Adicionar(usuario);

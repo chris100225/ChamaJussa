@@ -1,13 +1,14 @@
+using ChamaJussaAPI.Domains;
+using ChamaJussaAPI.DTOs.OrdemServicoDto;
+using ChamaJussaAPI.Exceptions;
+using ChamaJussaAPI.Interfaces;
+using Microsoft.AspNetCore.Http;
 using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using System.Threading.Tasks;
-using Microsoft.AspNetCore.Http;
-using ChamaJussaAPI.Domains;
-using ChamaJussaAPI.DTOs.OrdemServicoDto;
-using ChamaJussaAPI.Exceptions;
-using ChamaJussaAPI.Interfaces;
+using static System.Net.Mime.MediaTypeNames;
 
 namespace ChamaJussaAPI.Applications.Services
 {
@@ -22,27 +23,29 @@ namespace ChamaJussaAPI.Applications.Services
             _storageService = storageService;
         }
 
-        private static LerOrdemServicoDto ConverterParaDto(OrdemDeServico os)
+        private static LerOrdemServicoDto ConverterParaDto(OrdemDeServico os) => new LerOrdemServicoDto
         {
-            return new LerOrdemServicoDto
-            {
-                OsId = os.os_id,
-                NomeItem = os.nome_item,
-                Solicitante = os.solicitante,
-                SolicitanteNome = os.solicitanteNavigation?.nome,
-                DtCriacao = os.dt_criacao,
-                LocalizacaoId = os.localizacao_id,
-                LocalizacaoNome = os.localizacao != null ? $"{os.localizacao.nome} (Andar: {os.localizacao.andar})" : null,
-                Descricao = os.descricao,
-                Imagem = os.imagem,
-                StatusId = os.status,
-                StatusNome = os.statusNavigation?.nome,
-                FilaId = os.fila,
-                FilaNome = os.filaNavigation?.nome
-            };
+            OsId = os.OSID,
+            NomeItem = os.NomeItem,
+            Solicitante = os.Solicitante,
+            SolicitanteNome = os.SolicitanteNavigation?.Nome,
+            DtCriacao = os.DT_Criacao,
+            LocalizacaoId = os.LocalizacaoID,
+            LocalizacaoNome = os.Localizacao != null ? $"{os.Localizacao.Nome} (Andar: {os.Localizacao.Andar})" : null,
+            Descricao = os.Descricao,
+            Imagem = os.Imagem != null ? $"data:image/jpeg;base64" : null,             // fallback 
+            StatusId = os.StatusOrdemID,
+            StatusNome = os.StatusOrdem?.Nome,
+            FilaId = os.FilaID,
+            FilaNome = os.Fila?.Nome
+        };
+
+        public IStorageService Get_storageService1()
+        {
+            return _storageService;
         }
 
-        public async Task<LerOrdemServicoDto> AdicionarAsync(CriarOrdemServicoDto osDto, Guid usuarioId)
+        public async Task<LerOrdemServicoDto> AdicionarAsync(CriarOrdemServicoDto osDto, Guid usuarioId, IStorageService _storageService1)
         {
             if (string.IsNullOrWhiteSpace(osDto.NomeItem))
             {
@@ -71,20 +74,20 @@ namespace ChamaJussaAPI.Applications.Services
 
             OrdemDeServico os = new OrdemDeServico
             {
-                nome_item = osDto.NomeItem,
-                solicitante = usuarioId,
-                dt_criacao = DateTime.Now,
-                localizacao_id = osDto.LocalizacaoId,
-                descricao = osDto.Descricao,
-                imagem = urlImagem,
-                status = statusIdInicial,
-                fila = filaIdInicial
+                NomeItem = osDto.NomeItem,
+                Solicitante = usuarioId,
+                DT_Criacao = DateTime.Now,
+                LocalizacaoID = osDto.LocalizacaoId,
+                Descricao = osDto.Descricao,
+                Imagem = urlImagem,
+                StatusOrdemID = statusIdInicial,
+                FilaID = filaIdInicial
             };
 
             _repository.Adicionar(os);
 
             // Recarrega a OS do banco de dados para popular as entidades navegacionais
-            var osBanco = _repository.ObterPorId(os.os_id);
+            var osBanco = _repository.ObterPorId(os.OSID);
             return osBanco != null ? ConverterParaDto(osBanco) : ConverterParaDto(os);
         }
 
@@ -111,17 +114,17 @@ namespace ChamaJussaAPI.Applications.Services
             {
                 throw new DomainException("Ordem de serviço não encontrada.");
             }
-            return os.imagem;
+            return os.Imagem;
         }
 
         private static bool IsStatusAberto(OrdemDeServico os)
         {
-            if (os.statusNavigation != null && !string.IsNullOrWhiteSpace(os.statusNavigation.nome))
+            if (os.StatusOrdem != null && !string.IsNullOrWhiteSpace(os.StatusOrdem.Nome))
             {
-                return string.Equals(os.statusNavigation.nome, "Aberto", StringComparison.OrdinalIgnoreCase) ||
-                       string.Equals(os.statusNavigation.nome, "Aberta", StringComparison.OrdinalIgnoreCase);
+                return string.Equals(os.StatusOrdem.Nome, "Aberto", StringComparison.OrdinalIgnoreCase) ||
+                       string.Equals(os.StatusOrdem.Nome, "Aberta", StringComparison.OrdinalIgnoreCase);
             }
-            return os.status == 1;
+            return os.StatusOrdemID == 1;
         }
 
         public async Task<LerOrdemServicoDto> EditarAsync(int id, EditarOrdemServicoDto dto)
@@ -139,12 +142,12 @@ namespace ChamaJussaAPI.Applications.Services
 
             if (!string.IsNullOrWhiteSpace(dto.NomeItem))
             {
-                os.nome_item = dto.NomeItem;
+                os.NomeItem = dto.NomeItem;
             }
 
             if (!string.IsNullOrWhiteSpace(dto.Descricao))
             {
-                os.descricao = dto.Descricao;
+                os.Descricao = dto.Descricao;
             }
 
             if (dto.LocalizacaoId.HasValue)
@@ -153,17 +156,17 @@ namespace ChamaJussaAPI.Applications.Services
                 {
                     throw new DomainException("A localização informada não existe.");
                 }
-                os.localizacao_id = dto.LocalizacaoId.Value;
+                os.LocalizacaoID = dto.LocalizacaoId.Value;
             }
 
             if (dto.Imagem != null && dto.Imagem.Length > 0)
             {
-                os.imagem = await _storageService.UploadImagemAsync(dto.Imagem);
+                os.Imagem = await _storageService.UploadImagemAsync(dto.Imagem);
             }
 
             _repository.Atualizar(os);
 
-            var osAtualizada = _repository.ObterPorId(os.os_id);
+            var osAtualizada = _repository.ObterPorId(os.OSID);
             return osAtualizada != null ? ConverterParaDto(osAtualizada) : ConverterParaDto(os);
         }
 
@@ -196,10 +199,10 @@ namespace ChamaJussaAPI.Applications.Services
                 throw new DomainException("O status informado não existe.");
             }
 
-            os.status = statusId;
+            os.StatusOrdemID = statusId;
             _repository.Atualizar(os);
 
-            var osAtualizada = _repository.ObterPorId(os.os_id);
+            var osAtualizada = _repository.ObterPorId(os.OSID);
             return osAtualizada != null ? ConverterParaDto(osAtualizada) : ConverterParaDto(os);
         }
     }
